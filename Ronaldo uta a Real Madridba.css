@@ -68,6 +68,7 @@ body {
 table {
     border-collapse: collapse;
 }
+
 tbody td {
     border-color: rgb(161, 224, 34);
     border-style: solid;
@@ -77,6 +78,7 @@ tbody td {
 thead th {
 border: 2px dotted white
 }
+
 .tizmeccs {
   width: 400px;
   margin-left: auto;
@@ -96,6 +98,7 @@ border: 2px dotted white
   text-align: left;
   background-color: rgb(137, 194, 73);
 }
+
 .tizmeccs2{
     text-align: justify;
     background-color: rgb(137, 194, 73);
@@ -116,18 +119,22 @@ border: 2px dotted white
     height: 180px;
     background-color: black;
 }
+
 .jobbra {
     float: right;
     margin-top: 0;
     width: 650px;
+    margin-bottom: 10px;
 }
+
 .lejjebb {
      margin-top: 0;
      padding-top: 0;
 }
 
-    p:hover, li:hover, td:hover, h3:hover {
+    p:hover, li:hover, .Ferguson-idezet:hover, td:hover, h3:hover {
   font-size: 1.3em;
+  color: darkblue;
 }
 
 .manutd {
@@ -141,39 +148,52 @@ border: 2px dotted white
 }
 
 .manutd-szoveg {
-    font-size: 2.1em; 
     font-weight: bold;
     text-align: justify;
-    margin: 60px 0 0 0;       
+    margin: 0;
+    padding-top: 0;
 }
+
+.Ferguson-idezet {
+    font-weight: bold;
+    text-align: justify;
+    margin: 0;
+    padding-top: 40px;
+    font-style: italic;
+}
+
 .manutd a {
     color: #FBE122;
 }
 
 .manutd-kep {
     float: right;
-    width: 600px;
+    width: 450px;
     max-width: 50%;
-    margin: 0 0 15px 30px;    
+    margin: 0 0 15px 30px;
     border: 4px solid #FBE122;
 }
+
 .manutd-kep-2 {
     display: block;
     margin: 10px auto 15px auto;
     width: 300px;
     border: solid 5px white;
 }
+
 .manutd-fejlodes {
     margin: 30px 0 0 0;
     padding: 15px 15px 40px 15px;
     background-color: #DA291C;
-    color: yellow;
+    color: white;
     overflow: hidden;
     margin: 10px 0 0 0;
 }
+
 .nincs-elojel {
     list-style-type: none;
 }
+
 .olasz {
     background-image: url("kepek/olasz zászló.webp");
     text-align: center;
@@ -184,12 +204,14 @@ border: 2px dotted white
     font-weight: bold;
     font-size: 16px;
 }
+
 .idezet {
     float: left;
     width: 300px;
     padding: 0 10px;
     margin: 0 60px;
 }
+
 .angol {
     background-image: url(kepek/angol\ zászló.webp);
     text-align: center;
@@ -200,6 +222,7 @@ border: 2px dotted white
     font-weight: bold;
     font-size: 16px;
 }
+
 .belga {
     background-image: url(kepek/belga\ zászló.jpg);
     text-align: center;
@@ -210,10 +233,12 @@ border: 2px dotted white
     font-weight: bold;
     font-size: 16px;
 }
+
 .olasz, .angol, .belga {
     color: white;
     text-shadow: 1px 1px 3px black, 0 0 6px black;
 }
+
 .manutd-csucson {
     background-color: #DA291C;
     color: white;
@@ -221,4 +246,10 @@ border: 2px dotted white
     padding: 15px 15px 60px 15px;
     overflow: hidden;
     clear: both;
+}
+
+.Ronaldo-medal {
+    width: 500px;
+    margin-left: 650px;
+    border: #fbc822 solid 5px;
 }

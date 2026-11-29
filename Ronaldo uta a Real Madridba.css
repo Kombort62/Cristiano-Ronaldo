@@ -6,19 +6,29 @@ body {
 .cimek {
     text-align: center;
     font-weight: bold;
+    color: white;
+    margin: 0;
+    padding: 10px 0;
+    background-color: black;
+    position: relative;
+    top: 120px;
 }
+
 .madeira {
     text-align: justify;
     width: 650px;
-    margin-bottom: 200px;
+    margin-bottom: 25px;
 }
+
 .becenevek {
     font-style:italic ;
 }
+
 .ronaldo-sopor{
     height: 100;
     text-align: center;
 }
+
 .ronaldo-sporting{
     margin: 15px;
   margin-right: 50px;
@@ -38,6 +48,7 @@ body {
     list-style-type: none;
     padding-left: 0;
 }
+
 .FocilabdaJel li {
     background-image: url(kepek/Sporting_CP.webp);
     background-size: 20px 20px;
@@ -46,6 +57,14 @@ body {
     margin-bottom: 5px;
     padding-left: 30px;
 }
+
+.sporting-lista {
+    background-color: rgb(137, 194, 73);
+    padding: 15px;
+    overflow: hidden;
+    clear: both;
+}
+
 table {
     border-collapse: collapse;
 }
@@ -82,6 +101,7 @@ border: 2px dotted white
     background-color: rgb(137, 194, 73);
     padding-bottom: 100px;
     clear: both;
+    margin-top: 10px;
 }
 
 .sporting-szoveg {
@@ -89,8 +109,12 @@ border: 2px dotted white
     margin: 0 0 15px 0;
 
 }
-.szereny-kezdet{
-    background-color: aliceblue;
+.szereny-kezdet {
+    background-image: url(kepek/ronaldo-fejlec.png);
+    background-size: auto 100%;
+    background-position: center center;
+    height: 180px;
+    background-color: black;
 }
 .jobbra {
     float: right;
@@ -99,15 +123,10 @@ border: 2px dotted white
 }
 .lejjebb {
      margin-top: 0;
-     padding-top: 80px;
+     padding-top: 0;
+}
 
-}
-.madeira {
-    text-align: justify;
-    width: 650px;
-    margin-bottom: 200px;
-}
-    p:hover, h1:hover, li:hover, td:hover, h3:hover {
+    p:hover, li:hover, td:hover, h3:hover {
   font-size: 1.3em;
 }
 
@@ -115,9 +134,10 @@ border: 2px dotted white
     background-color: #DA291C;
     color: white;
     text-align: justify;
-    padding: 15px 15px 60px 15px;
-    display: flow-root;
+    padding: 15px 15px 20px 15px;
+    overflow: hidden;
     clear: both;
+    margin-top: 25px;
 }
 
 .manutd-szoveg {
@@ -138,16 +158,67 @@ border: 2px dotted white
     border: 4px solid #FBE122;
 }
 .manutd-kep-2 {
-    text-align: justify;
-    margin: 10px 770px 15px 770px;
+    display: block;
+    margin: 10px auto 15px auto;
     width: 300px;
     border: solid 5px white;
 }
 .manutd-fejlodes {
-    margin-top: 10px;
-    background-color: red;
-    color: rgb(253, 182, 51);
+    margin: 30px 0 0 0;
+    padding: 15px 15px 40px 15px;
+    background-color: #DA291C;
+    color: yellow;
+    overflow: hidden;
+    margin: 10px 0 0 0;
 }
 .nincs-elojel {
     list-style-type: none;
+}
+.olasz {
+    background-image: url("kepek/olasz zászló.webp");
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: left center;
+    padding: 15px 0;
+    font-weight: bold;
+    font-size: 16px;
+}
+.idezet {
+    float: left;
+    width: 300px;
+    padding: 0 10px;
+    margin: 0 60px;
+}
+.angol {
+    background-image: url(kepek/angol\ zászló.webp);
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: left center;
+    padding: 15px 0;
+    font-weight: bold;
+    font-size: 16px;
+}
+.belga {
+    background-image: url(kepek/belga\ zászló.jpg);
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: left center;
+    padding: 15px 0;
+    font-weight: bold;
+    font-size: 16px;
+}
+.olasz, .angol, .belga {
+    color: white;
+    text-shadow: 1px 1px 3px black, 0 0 6px black;
+}
+.manutd-csucson {
+    background-color: #DA291C;
+    color: white;
+    margin-top: 10px;
+    padding: 15px 15px 60px 15px;
+    overflow: hidden;
+    clear: both;
 }

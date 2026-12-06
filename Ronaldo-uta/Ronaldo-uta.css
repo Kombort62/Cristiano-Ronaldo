@@ -1,8 +1,8 @@
 body {
     background-color: antiquewhite;
     margin: 0;
-
 }
+
 .cimek {
     text-align: center;
     font-weight: bold;
@@ -14,10 +14,31 @@ body {
     top: 120px;
 }
 
-.madeira {
+.Kezdet {
+    background-color: rgb(145, 143, 143);
+    padding-bottom: 5px;
+    margin-bottom: 30px;
+}
+
+.Madeira {
+    background-color: #e8dcc0;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.madeira-szoveg {
     text-align: justify;
     width: 650px;
     margin-bottom: 25px;
+}
+
+.Madeira-kep {
+    float: right;
+    margin-top: 0;
+    width: 650px;
+    margin-bottom: 10px;
 }
 
 .becenevek {
@@ -63,6 +84,7 @@ body {
     padding: 15px;
     overflow: hidden;
     clear: both;
+    margin-top: 30px;
 }
 
 table {
@@ -118,13 +140,6 @@ border: 2px dotted white
     background-position: center center;
     height: 180px;
     background-color: black;
-}
-
-.jobbra {
-    float: right;
-    margin-top: 0;
-    width: 650px;
-    margin-bottom: 10px;
 }
 
 .lejjebb {
@@ -252,4 +267,29 @@ border: 2px dotted white
     width: 500px;
     margin-left: 650px;
     border: #fbc822 solid 5px;
+}
+
+.madrid {
+    background-color: white;
+    color: black;
+    padding: 15px 15px 40px 15px;
+    margin-top: 25px;
+    overflow: hidden;
+    clear: both;
+}
+
+.madrid-kep {
+    float: left;
+    width: 500px;
+    margin: 15px 50px 15px 15px;
+    border: 6px solid #D4AF37;
+}
+
+.madrid-szoveg {
+    font-size: 1.6em;
+    text-align: justify;
+    margin: 15px 15px 0 490px;
+}
+.madrid ul li{
+    list-style-type: none;
 }

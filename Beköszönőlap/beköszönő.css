@@ -1,0 +1,76 @@
+html,
+body {
+    height: 100%;
+}
+
+body {
+    background-color: antiquewhite;
+    margin: 0;
+}
+
+.fo-cim {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    height: 60px;
+    line-height: 60px;
+    background-color: black;
+    color: white;
+}
+
+.Real-madridi-ut,
+.kupak-2008 {
+    float: left;
+    width: 50%;
+    height: 100%;
+    text-align: center;
+    padding-top: 40px;
+    color: white;
+}
+
+.Real-madridi-ut {
+    background-color: #057017;
+}
+
+.kupak-2008 {
+    background-color: #DA291C;
+}
+.felso-cim {
+    font-size: 2.2em;
+    margin: 0 30px 20px 30px;
+}
+
+.felso-leiras {
+    font-size: 1.3em;
+    margin: 20px 30px 30px 30px;
+}
+
+.ut-kep,
+.kupak-kep {
+    width: 380px;
+    height: 380px;
+    background-color: black;
+}
+
+.ut-kep {
+    border: 5px solid #ffffff;
+}
+
+.kupak-kep {
+    border: 5px solid #ffffff;
+}
+
+.gomb {
+    text-decoration: none;
+    color: white;
+}
+
+.gomb:hover .felso-cim,
+.gomb:hover .felso-leiras {
+    color: #FBE122;
+}
+
+.gomb:hover .ut-kep,
+.gomb:hover .kupak-kep {
+    border-color: #FBE122;
+}

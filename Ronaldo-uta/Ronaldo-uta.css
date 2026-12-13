@@ -13,6 +13,14 @@ body {
     position: relative;
     top: 120px;
 }
+.szereny-kezdet {
+    background-image: url(kepek/ronaldo-fejlec.png);
+    background-size: auto 100%;
+    background-position: center center;
+    height: 180px;
+    background-color: black;
+    margin-bottom: 40px;
+}
 .Kezdet {
     background-color: rgb(145, 143, 143);
     padding-bottom: 5px;
@@ -32,6 +40,7 @@ body {
     text-align: justify;
     width: 650px;
     margin-bottom: 25px;
+    font-size: 20px;
 }
 
 .Madeira-kep {
@@ -76,6 +85,7 @@ body {
     background-position: left center;
     margin-bottom: 5px;
     padding-left: 30px;
+    font-size: 20px;
 }
 
 .sporting-lista {
@@ -140,14 +150,6 @@ thead th {
     text-align: left;
     margin: 0 0 15px 0;
 
-}
-.szereny-kezdet {
-    background-image: url(kepek/ronaldo-fejlec.png);
-    background-size: auto 100%;
-    background-position: center center;
-    height: 180px;
-    background-color: black;
-    margin-bottom: 40px;
 }
 
 .lejjebb {

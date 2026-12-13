@@ -13,7 +13,6 @@ body {
     position: relative;
     top: 120px;
 }
-
 .Kezdet {
     background-color: rgb(145, 143, 143);
     padding-bottom: 5px;
@@ -101,6 +100,12 @@ tbody td {
 thead th {
     border: 2px dotted white
 }
+.tizmeccs td, .tizmeccs th {
+    font-size: 16px;
+}
+.tizmeccs td:hover {
+    font-size: 16px;
+}
 
 .tizmeccs {
   width: 400px;
@@ -142,6 +147,7 @@ thead th {
     background-position: center center;
     height: 180px;
     background-color: black;
+    margin-bottom: 40px;
 }
 
 .lejjebb {
@@ -150,7 +156,7 @@ thead th {
 }
 
 p:hover, li:hover, .Ferguson-idezet:hover, td:hover, h3:hover {
-  font-size: 20px;
+  font-size: 24px;
   color: darkblue;
 }
 
@@ -221,7 +227,7 @@ p:hover, li:hover, .Ferguson-idezet:hover, td:hover, h3:hover {
     background-position: left center;
     padding: 15px 0;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 24px;
 }
 
 .idezet {
@@ -239,7 +245,7 @@ p:hover, li:hover, .Ferguson-idezet:hover, td:hover, h3:hover {
     background-position: left center;
     padding: 15px 0;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 24px;
 }
 
 .belga {
@@ -250,7 +256,7 @@ p:hover, li:hover, .Ferguson-idezet:hover, td:hover, h3:hover {
     background-position: left center;
     padding: 15px 0;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 24px;
 }
 
 .olasz, .angol, .belga {
@@ -292,7 +298,7 @@ p:hover, li:hover, .Ferguson-idezet:hover, td:hover, h3:hover {
 }
 
 .madrid-szoveg {
-    font-size: 25px;
+    font-size: 24px;
     text-align: justify;
     margin: 15px 15px 0 490px;
 }
@@ -300,13 +306,16 @@ p:hover, li:hover, .Ferguson-idezet:hover, td:hover, h3:hover {
     list-style-type: none;
 }
 .madrid-szoveg li:hover {
-    font-size: 25px;
+    font-size: 24px;
     color: black;
 }
 .Ferguson-idezet:hover {
-    font-size: 1.5em;
+    font-size: 24px;
 }
 .madrid a {
     color: #D4AF37;
     text-decoration: underline none;
+}
+.trofeara {
+    color: #FBE122;
 }

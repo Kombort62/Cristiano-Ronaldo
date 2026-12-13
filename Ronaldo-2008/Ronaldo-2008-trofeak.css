@@ -30,7 +30,7 @@ body {
 }
 .trofea-cim {
     margin: 0 0 25px 0;
-    font-size: 36px;
+    font-size: 39px;
     text-align: center;
 }
 
@@ -44,9 +44,8 @@ body {
     margin: 0 0 15px 30px;
 }
 
-.trofea-szoveg, li {
+.trofea-szoveg, .trofea-szoveg li {
     text-align: justify;
-    font-size: 36px;
     margin: 0;
     list-style-type: none;
 }
@@ -81,11 +80,6 @@ body {
     background-color: #DA291C;
     color: white;
 }
-
-.trofea-klub img {
-    border: 5px solid #FBE122;
-}
-
 .trofea-klub a:link {
     color: #FBE122;
 }
@@ -96,4 +90,10 @@ body {
 
 .trofea-klub a:hover {
     color: white;
+}
+body, h2, h3, p, li, td, th {
+    font-size: 36px;
+}
+li {
+    list-style-type: none;
 }

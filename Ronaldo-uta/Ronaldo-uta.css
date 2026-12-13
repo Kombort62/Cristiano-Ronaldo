@@ -17,15 +17,16 @@ body {
 .Kezdet {
     background-color: rgb(145, 143, 143);
     padding-bottom: 5px;
-    margin-bottom: 30px;
+    margin: 20px 15px 0 15px;
+    border: 4px solid #4a4a4a;
 }
 
 .Madeira {
     background-color: #e8dcc0;
-    margin-top: 30px;
-    margin-bottom: 30px;
+    margin: 30px 15px 0 15px;
     padding: 15px;
     overflow: hidden;
+    border: 4px solid #1f7a8c;
 }
 
 .madeira-szoveg {
@@ -46,7 +47,6 @@ body {
 }
 
 .ronaldo-sopor{
-    height: 100;
     text-align: center;
 }
 
@@ -84,7 +84,8 @@ body {
     padding: 15px;
     overflow: hidden;
     clear: both;
-    margin-top: 30px;
+    margin: 30px 15px 0 15px;
+    border: 4px solid #057017;
 }
 
 table {
@@ -98,7 +99,7 @@ tbody td {
     
 }
 thead th {
-border: 2px dotted white
+    border: 2px dotted white
 }
 
 .tizmeccs {
@@ -126,7 +127,8 @@ border: 2px dotted white
     background-color: rgb(137, 194, 73);
     padding-bottom: 100px;
     clear: both;
-    margin-top: 10px;
+    margin: 30px 15px 0 15px;
+    border: 4px solid #057017;
 }
 
 .sporting-szoveg {
@@ -147,8 +149,8 @@ border: 2px dotted white
      padding-top: 0;
 }
 
-    p:hover, li:hover, .Ferguson-idezet:hover, td:hover, h3:hover {
-  font-size: 1.3em;
+p:hover, li:hover, .Ferguson-idezet:hover, td:hover, h3:hover {
+  font-size: 20px;
   color: darkblue;
 }
 
@@ -159,7 +161,8 @@ border: 2px dotted white
     padding: 15px 15px 20px 15px;
     overflow: hidden;
     clear: both;
-    margin-top: 25px;
+    margin: 30px 15px 0 15px;
+    border: 4px solid #FBE122;
 }
 
 .manutd-szoveg {
@@ -167,6 +170,7 @@ border: 2px dotted white
     text-align: justify;
     margin: 0;
     padding-top: 0;
+    font-size: 24px;
 }
 
 .Ferguson-idezet {
@@ -197,12 +201,12 @@ border: 2px dotted white
 }
 
 .manutd-fejlodes {
-    margin: 30px 0 0 0;
+    margin: 30px 15px 0 15px;
     padding: 15px 15px 40px 15px;
     background-color: #DA291C;
     color: white;
     overflow: hidden;
-    margin: 10px 0 0 0;
+    border: 4px solid #FBE122;
 }
 
 .nincs-elojel {
@@ -257,10 +261,11 @@ border: 2px dotted white
 .manutd-csucson {
     background-color: #DA291C;
     color: white;
-    margin-top: 10px;
+    margin: 30px 15px 0 15px;
     padding: 15px 15px 60px 15px;
     overflow: hidden;
     clear: both;
+    border: 4px solid #FBE122;
 }
 
 .Ronaldo-medal {
@@ -273,9 +278,10 @@ border: 2px dotted white
     background-color: white;
     color: black;
     padding: 15px 15px 40px 15px;
-    margin-top: 25px;
+    margin: 30px 15px 0 15px;
     overflow: hidden;
     clear: both;
+    border: 4px solid #D4AF37;
 }
 
 .madrid-kep {
@@ -286,10 +292,21 @@ border: 2px dotted white
 }
 
 .madrid-szoveg {
-    font-size: 1.6em;
+    font-size: 25px;
     text-align: justify;
     margin: 15px 15px 0 490px;
 }
 .madrid ul li{
     list-style-type: none;
+}
+.madrid-szoveg li:hover {
+    font-size: 25px;
+    color: black;
+}
+.Ferguson-idezet:hover {
+    font-size: 1.5em;
+}
+.madrid a {
+    color: #D4AF37;
+    text-decoration: underline none;
 }
